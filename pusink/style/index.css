@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: url('../sch.jpeg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background-color: rgba(255, 255, 255, 0.2); /* dari white → transparan */
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3); /* efek kaca */
+}
+
+.box h2 {
+    color: #9a2424;
+    font-size: 20px;
+    margin-bottom:3px;
+    font-weight: 600;
+    font-weight: bold;
+}
+.box h5{
+    margin-bottom: 20px;
+    color: #9a2424;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+
+}
+
+.register{
+    text-align: center;
+}
+
+.logo{
+    width: 125px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.password-container i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+    font-size: 16px;
+}
+
+.password-container i:hover {
+    color: #24559A;
+}
+
+button {
+    background-color: #9a3434;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #7d2a2a;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    background: white;
+}
+input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+}
+
+select:focus{
+    outline:none;
+    border-color:#a83232;
+    box-shadow:0 0 5px rgba(168,50,50,0.3);
+}

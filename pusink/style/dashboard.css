@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(135deg, #4260d8, #262c36);
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+/* HEADER */
+header{
+    background:rgb(5, 5, 60);
+    color: white;
+    padding:18px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+ 
+}
+
+.nav-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+    position: relative;
+}
+
+.nav-container h2{
+    font-size:18px;
+    color:#ffffff;
+}
+
+/* LOGOUT */
+.logout{
+    background:#1d336c;
+    color:#bec3ff;
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:6px;
+    font-size:13px;
+    transition:0.3s;
+    position: absolute;
+    right: 0;
+    background:#534982;
+    transition:0.3s;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.logout:hover{
+    background:#2b256e;
+}
+
+/* CONTAINER */
+.container{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    padding:40px 20px;
+}
+
+/* CARD */
+.card{
+    background-color: rgba(255, 255, 255, 0.151); /* dari white → transparan */
+    width:100%;
+    max-width:1100px;
+    padding:25px;
+    border-radius:16px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3); /* efek kaca */
+    
+}
+
+/* HEADER CARD */
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.card-header h3{
+    font-size:18px;
+    color:#131959;
+}
+
+/* BUTTON TAMBAH */
+.tambah{
+    background:rgb(5, 5, 60);
+    color:white;
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:6px;
+    font-size:13px;
+}
+
+.tambah:hover{
+    background:#04001e;
+}
+
+/* SEARCH */
+form{
+    margin-bottom:20px;
+}
+
+form input{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    outline:none;
+}
+
+form button{
+    padding:10px 14px;
+    border:none;
+    background:#000000;
+    color:white;
+    border-radius:6px;
+    margin-left:5px;
+    cursor:pointer;
+}
+
+form a{
+    padding:10px 14px;
+    background:#ccc;
+    border-radius:6px;
+    text-decoration:none;
+    color:black;
+    margin-left:5px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background: #1f3f6d;
+    text-align:left;
+    padding:12px;
+    font-size:13px;
+    color:#ffffff;
+    border-bottom:2px solid #eee;
+}
+
+td{
+    padding:12px;
+    font-size:14px;
+    border-bottom:1px solid #eee;
+}
+
+tr:hover{
+    background:#6e71ff;
+}
+
+/* BUTTON AKSI */
+.edit,
+.hapus{
+    padding:5px 10px;
+    border-radius:5px;
+    text-decoration:none;
+    font-size:18px;
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    font-size:13px;
+    color:#888;
+}
+
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:7px;
+}
+
+.search-box{
+    display:contents;
+    align-items:center;
+    gap:10px;
+}
+
+.alpi{
+    gap: 8px;
+}
+
+.user-info{
+    position:absolute;
+    left:0;
+    font-weight:bold;
+    font-size:14px;
+}
